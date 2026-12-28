@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ŐRPONT Szolgálatnapló (offline)</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0F3528">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ŐRPONT">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="wrap"><section class="card">
+
+  <header class="brand">
+    <div class="brand-line">
+      <svg class="ico brand-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v5c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6zM8.5 12l2.5 2.5 4.5-5"/></svg>
+      <div class="brand-text">
+        <strong>ŐRPONT</strong>
+        <span>Offline szolgálatnapló</span>
+      </div>
+      <span id="netBadge" class="badge">…</span>
+    </div>
+    <div class="association">
+      <div class="crest">
+        <img id="orgCrest" alt="">
+        <svg class="ico crest-empty" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v5c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6zM8.5 12l2.5 2.5 4.5-5"/></svg>
+      </div>
+      <div>
+        <h1 id="orgName"></h1>
+        <div id="orgCity" class="sub"></div>
+      </div>
+    </div>
+  </header>
+
+  <div id="app" class="section"></div>
+
+</section></main>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<dialog id="loginDlg">
+  <form method="dialog" id="loginForm">
+    <h2>Belépés</h2>
+    <p class="muted">A törzsadatok frissítéséhez és a szinkronizáláshoz online belépés kell.
+      Az igazolványszámot és a PIN-t az eszköz nem tárolja.</p>
+    <label class="fld">
+      <span>Polgárőr igazolványszáma</span>
+      <input id="cardInput" type="password" autocomplete="off" autocapitalize="characters" maxlength="60" placeholder="Igazolványszám">
+    </label>
+    <label class="fld">
+      <span>PIN-kód</span>
+      <input id="pinInput" type="password" inputmode="numeric" autocomplete="off" maxlength="8" placeholder="PIN-kód">
+    </label>
+    <p id="loginHint" class="muted"></p>
+    <p id="loginErr" class="err"></p>
+    <div class="row">
+      <button type="button" id="loginCancel" class="btn">Mégse</button>
+      <button type="submit" id="loginGo" class="btn primary">Belépés</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
