@@ -119,3 +119,10 @@ dialog h2{ margin-top:0; }
   .brand,.section{ padding:16px; }
   .bar .ico{ display:none; }
 }
+
+/* iPhone, iPad: a dátum- és időmező ne lógjon ki, és érintéskor ne nagyítson rá a Safari. */
+@supports (-webkit-touch-callout: none){
+  input[type=date],input[type=time]{ -webkit-appearance:none; appearance:none; min-width:0; max-width:100%; }
+  input::-webkit-date-and-time-value{ min-height:1.4em; text-align:left; }
+  input,select,textarea{ font-size:16px; }
+}
