@@ -2,7 +2,7 @@
  * Az alkalmazás fájljait gyorsítótárból szolgálja ki (offline is indul),
  * a háttérben frissíti őket. Verzióváltáskor növeld a CACHE nevét. */
 const PREFIX = "orpont-offline-";
-const CACHE = PREFIX + "v2.5";
+const CACHE = PREFIX + "v2.6";
 const ASSETS = [
   "./", "./index.html", "./app.js", "./style.css", "./config.js",
   "./manifest.webmanifest", "./icon.svg", "./icon-192.png", "./icon-512.png",
